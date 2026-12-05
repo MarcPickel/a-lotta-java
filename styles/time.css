@@ -1,0 +1,59 @@
+@import "./variables.css";
+@import "./header.css";
+
+.stopwatch {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 30px;
+  border: 5px solid;
+  border-radius: 50px;
+  background-color: #fff;
+}
+
+.stopwatch__display {
+  margin-bottom: 25px;
+  font-size: 50px;
+  font-family: monospace;
+  font-weight: 700;
+  text-shadow: 2px 2px 2px #0000004f;
+}
+
+.stopwatch__button {
+  margin: 5px;
+  padding: 10px 20px;
+  font-size: 20px;
+  font-weight: 700;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  transition: background-color 0.5s ease;
+}
+
+.stopwatch__button:hover {
+  cursor: pointer;
+}
+
+.stopwatch__start-button {
+  background-color: #056505;
+}
+
+.stopwatch__start-button:hover {
+  background-color: #056505bd;
+}
+
+.stopwatch__stop-button {
+  background-color: #940505;
+}
+
+.stopwatch__stop-button:hover {
+  background-color: #940505b1;
+}
+
+.stopwatch__reset-button {
+  background-color: #0003d0;
+}
+
+.stopwatch__reset-button:hover {
+  background-color: #0003d0b7;
+}
