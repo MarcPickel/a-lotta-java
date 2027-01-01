@@ -1,5 +1,6 @@
 @import "./styles/calculators.css";
 @import "./styles/time.css";
+@import "./styles/counters.css";
 @import "./styles/variables.css";
 
 .body {

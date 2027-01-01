@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="" UTF-8 />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>A Lotta Java</title>
+    <meta
+      name="description"
+      content="A webpage to help me hone and master my JavaScript skills"
+    />
+    <link rel="icon" href="favicon.ico" type="image/x-icon" />
+    <link href="../index.css" rel="stylesheet" />
+  </head>
+
+  <body class="body">
+    <header class="header">
+      <a href="../index.html">
+        <img src="../assets/js-logo.png" class="nav__logo" />
+      </a>
+      <nav class="nav">
+        <ul class="nav__menu">
+          <li><a href="../index.html" class="nav__menu-item">Home</a></li>
+          <li>
+            <a href="calculators.html" class="nav__menu-item">Calculators</a>
+          </li>
+          <li>
+            <a href="#" class="nav__menu-item">Graphs</a>
+          </li>
+          <li>
+            <a href="#" class="nav__menu-item">Tables</a>
+          </li>
+          <li>
+            <a href="#" class="nav__menu-item">Drop Downs</a>
+          </li>
+          <li>
+            <a href="counters.html" class="nav__menu-item">Counters</a>
+          </li>
+          <li>
+            <a href="time.html" class="nav__menu-item">Clocks & Timers</a>
+          </li>
+          <li>
+            <a href="#" class="nav__menu-item">Calendar</a>
+          </li>
+          <li>
+            <a href="#" class="nav__menu-item">Images</a>
+          </li>
+          <li>
+            <a href="#" class="nav__menu-item">Psychological Tricks</a>
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main class="main main_centered">
+      <!-- Simple Counter -->
+
+      <section class="section">
+        <h1 class="section__title">Counter</h1>
+        <div class="counter">
+          <label class="counter__display">0</label>
+          <div class="counter__buttons">
+            <button class="counter__button" id="decrease-btn">Decrease</button
+            ><button class="counter__button" id="reset-btn">Reset</button
+            ><button class="counter__button" id="increase-btn">Increase</button>
+          </div>
+        </div>
+      </section>
+    </main>
+  </body>
+  <script src="../features/counters.js" type="module"></script>
+</html>

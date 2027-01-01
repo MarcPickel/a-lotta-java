@@ -1,0 +1,28 @@
+.counter {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.counter__display {
+  font-size: 80px;
+}
+
+.counter__buttons {
+  margin-top: 10px;
+  display: flex;
+  gap: 12px;
+}
+
+.counter__button {
+  padding: 8px 12px;
+  font-size: 18px;
+  background-color: #5c5cdb;
+  color: white;
+  border-radius: 10px;
+}
+
+.counter__button:hover {
+  background-color: #5252cb;
+  cursor: pointer;
+}
